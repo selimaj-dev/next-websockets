@@ -1,0 +1,19 @@
+{
+  "name": "next-websockets",
+  "version": "1.0.0",
+  "main": "dist/cli.js",
+  "repository": "git@github.com:selimaj-dev/next-websockets.git",
+  "author": "Klesti Selimaj <klesti.selimay@icloud.com>",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "next-websockets": "dist/bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev:tool": "next-websockets"
+  },
+  "dependencies": {
+    "@types/node": "^25.2.2"
+  }
+}
