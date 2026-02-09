@@ -7,11 +7,11 @@
   "license": "Apache-2.0",
   "type": "module",
   "bin": {
-    "next-websockets": "dist/index.js"
+    "next-websockets": "dist/bin/cli.js"
   },
   "scripts": {
     "build": "tsc",
-    "dev:tool": "next-websockets"
+    "dev": "next-websockets"
   },
   "dependencies": {
     "@types/node": "^25.2.2"
