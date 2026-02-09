@@ -1,10 +1,5 @@
 #!/usr/bin/env node
 
-console.log(clc.red("   ▲ Next.js (websockets)"));
-    console.log(`   - Local:        http://localhost:3000`);
-    console.log(`   - Network:      http://192.168.100.3:3000`);
-    console.log(`   - Environments: .env`);
-
 import clc from "cli-color";
 import { createServer, IncomingMessage } from "http";
 import next from "next";
