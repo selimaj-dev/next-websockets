@@ -7,11 +7,11 @@
   "license": "Apache-2.0",
   "type": "module",
   "bin": {
-    "next-websockets": "dist/index.js"
+    "next-websockets": "dist/bin/index.js"
   },
   "scripts": {
     "build": "tsc",
-    "dev": "tsc && node dist/index.js"
+    "dev": "tsc && node dist/bin/index.js"
   },
   "dependencies": {
     "@types/cli-color": "^2.0.6",
