@@ -9,6 +9,9 @@ export interface WsRouteHandler {
   upgrade?: (req: Request, socket: Duplex, head: NonSharedBuffer) => void;
   post?: (req: Request) => void;
   get?: (req: Request) => void;
+  put?: (req: Request) => void;
+  delete?: (req: Request) => void;
+  patch?: (req: Request) => void;
 }
 
 export class NextWebsocketApp {

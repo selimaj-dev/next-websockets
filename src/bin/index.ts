@@ -22,6 +22,13 @@ app.prepare().then(() => {
 
   const wss = new WebSocketServer({ noServer: true });
 
+  // Request
+  server.on("request", (req) => {
+    if (!req.url || !req.method) return;
+
+    config?.app.emit(req.method as any, req.url, toRequest(req));
+  });
+
   // Upgrade HTTP → WebSocket
   server.on("upgrade", (req, socket, head) => {
     if (!req.url) return;
