@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 
-export async function listWsFiles(dir: string) {
+export function listWsFiles(dir: string) {
   const files: string[] = [];
 
   function walk(currentDir: string) {
@@ -18,7 +18,5 @@ export async function listWsFiles(dir: string) {
 
   walk(dir);
 
-  const modules = await Promise.all(files.map((file) => import(file)));
-
-  return modules;
+  return files;
 }
