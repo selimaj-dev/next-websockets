@@ -15,7 +15,11 @@
   },
   "dependencies": {
     "@types/cli-color": "^2.0.6",
+    "@types/next": "^9.0.0",
     "@types/node": "^25.2.2",
-    "cli-color": "^2.0.4"
+    "@types/ws": "^8.18.1",
+    "cli-color": "^2.0.4",
+    "next": "^16.1.6",
+    "ws": "^8.19.0"
   }
 }
